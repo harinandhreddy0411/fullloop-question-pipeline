@@ -1,0 +1,22 @@
+{
+  "name": "novus-question-generator",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "generate": "node generate_questions.js",
+    "drafts": "node generate_drafts.js",
+    "testcases": "node generate_testcases.js",
+    "evaluate": "node evaluate_testcases.js",
+    "seed": "node seed_ready.js",
+    "check-seed": "node check_seed.js",
+    "seed-user": "node seed_user.js",
+    "server": "node server.js"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.45.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.6.1",
+    "express": "^4.19.2"
+  }
+}
